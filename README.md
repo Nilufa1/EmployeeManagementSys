@@ -151,3 +151,11 @@ Notes:
 - See `application.yml` for profile and datasource configuration.
 
 If you'd like, I can walk you through adding the GitHub secrets or update the README further.
+
+### Key Highlights
+
+- Implemented a layered architecture using Controller, Service, and Repository layers.
+- Developed RESTful APIs for employee CRUD operations with pagination, sorting, and search functionality.
+- Integrated Spring Data JPA with H2 database and MySQL profile support.
+- Added input validation, exception handling, and unit tests to improve application reliability.
+- Containerized the application using Docker and configured a GitHub Actions CI/CD pipeline for automated testing, image building, and Kubernetes deployment.
